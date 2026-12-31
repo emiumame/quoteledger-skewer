@@ -1,0 +1,22 @@
+{
+  "name": "quoteledger-skewer",
+  "displayName": "QuoteLedger Skewer",
+  "version": "0.1.0",
+  "description": "Keeps every quote and invoice of a job on one skewer: each quote you send gets a numbered version that is never overwritten, the invoice carries the same quote number and shows what changed and by how much, delivery dates are set up front and only changed on purpose, and every job is followed from quote to order, delivery, invoice, and payment. Your records live in your own spreadsheet (Excel or CSV), which you attach and Claude hands back updated. Claude drafts the documents and the emails; you send them yourself. For any business that quotes and invoices, in any language and currency.",
+  "author": {
+    "name": "asaame art design"
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "license": "Apache-2.0",
+  "keywords": [
+    "quote",
+    "estimate",
+    "invoice",
+    "billing",
+    "version-control",
+    "change-log",
+    "delivery-date",
+    "small-business",
+    "freelance"
+  ]
+}
